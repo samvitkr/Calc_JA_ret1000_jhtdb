@@ -83,7 +83,7 @@ woyn=	single(zeros(nzav,nxav,Ny/2));
 
 s=[Nz Nx];
 vjav=zeros(Nz,Nx);
-
+tic
 for time=tstart:tstep:tend
     	time
 
@@ -217,9 +217,6 @@ for time=tstart:tstep:tend
         Ic = Is(itarget-winiav:itarget+winiav);
         Kc = Ks(ktarget-winkav:ktarget+winkav);
 
-        ufieldb=circshift( ufieldb ,[kdelta idelta]);
-        vfieldb=circshift( vfieldb ,[kdelta idelta]);
-        wfieldb=circshift( wfieldb ,[kdelta idelta]);
 
         un=	un      +ufieldb(Kc,Ic,:);
         vn=	vn      +vfieldb(Kc,Ic,:);
@@ -295,6 +292,8 @@ for time=tstart:tstep:tend
     clear dudyt dvdyt dwdyt
     clear dudzt dvdzt dwdzt
     clear vozt woyt
+
+    toc
 end
 %counter
 

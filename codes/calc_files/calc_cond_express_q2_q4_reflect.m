@@ -8,9 +8,13 @@ Nz=1536;
 Lx=8*pi;
 Lz=3*pi;
 
-jcond=71;
-xbox=0.6;
-zbox=0.3;
+%jcond=71;
+%xbox=0.6;
+%zbox=0.3;
+
+jcond=105;
+xbox=0.7;
+zbox=0.4;
 
 jc=Ny-jcond+1;
 dx=Lx/Nx;
@@ -34,7 +38,7 @@ winkav=round(0.5*wink);
 nzav=2*winkav+1;
 nxav=2*winiav+1;
 
-vmul=10;
+vmul=2;
 load('../../data/JHTDB_RET1000.mat')
 uvav=abs((JHTDB_RET1000(:,3))./JHTDB_RET1000(end,2)^2);
 vthreshold=vmul*uvav(jcond);

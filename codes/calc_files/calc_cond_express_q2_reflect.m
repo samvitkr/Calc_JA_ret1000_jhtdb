@@ -13,13 +13,13 @@ Lz=3*pi;
 %xbox=0.8;
 %zbox=0.6;
 
-%jcond=105;
-%xbox=0.7;
-%zbox=0.4;
+jcond=105;
+xbox=0.7;
+zbox=0.4;
 
-jcond=71;
-xbox=0.6;
-zbox=0.3;
+% jcond=71;
+% xbox=0.6;
+% zbox=0.3;
 
 % jcond=54;
 % xbox=0.5;

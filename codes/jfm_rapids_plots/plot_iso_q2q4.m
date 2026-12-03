@@ -40,8 +40,8 @@ ycp=yp(jcond);
 
 % figname=sprintf("isosurf_v_dudy_jcond_%03d.fig",jcond);
 
-fvgp=fullfile(baseDir,sprintf("conditionalq2_w_ref_jcond_%03d.mat",jcond));
-fvgn=fullfile(baseDir,sprintf("conditionalq4_w_ref_jcond_%03d.mat",jcond));
+fvgp=fullfile(baseDir,sprintf("conditionalq2_w_pos_ref_jcond_%03d.mat",jcond));
+fvgn=fullfile(baseDir,sprintf("conditionalq2_w_neg_ref_jcond_%03d.mat",jcond));
 
 m1=matfile(fvgp,'Writable',true);
 m2=matfile(fvgn,'Writable',true);
@@ -246,7 +246,7 @@ title('(b)')
 xlabel('z^+')
 ylabel('x^+')
 %%
-fn=sprintf("isoq2q4_w_ref_cond_j_%03d.fig",jcond)
+fn=sprintf("isoq2_wpn_ref_cond_j_%03d.fig",jcond)
  saveas(f,fn)
 %%
 fl=figure('OuterPosition',[x1,y1,width,height]);
@@ -388,5 +388,5 @@ title('(b)')
 xlabel('z^+')
 ylabel('x^+')
 
-fn=sprintf("vortline_q2q4_w_ref_cond_j_%03d.fig",jcond)
+fn=sprintf("vortline_q2_wpn_ref_cond_j_%03d.fig",jcond)
  saveas(fl,fn)
